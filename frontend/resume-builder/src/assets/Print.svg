@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="1024" viewBox="0 0 1280 1024" xml:space="preserve">
+<desc>Created with Fabric.js 5.3.0</desc>
+<defs>
+</defs>
+<g transform="matrix(1 0 0 1 640 512)" id="background-logo"  >
+<rect style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(0,0,0); fill-rule: nonzero; opacity: 1;"  paint-order="stroke"  x="-640" y="-512" rx="0" ry="0" width="1280" height="1024" />
+</g>
+<g transform="matrix(1.9211538461538462 0 0 1.9211538461538462 640 395.6864080388972)" id="logo-logo"  >
+<g style=""  paint-order="stroke"   >
+		<g transform="matrix(0.917930923744532 0 0 0.9179309237445321 0 0)"  >
+<g style=""  paint-order="stroke"   >
+		<g transform="matrix(1 0 0 1 0 0)"  >
+<linearGradient id="SVGID_2_131181" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1 0 0 1 -100 -100)"  x1="0" y1="0" x2="0" y2="200">
+<stop offset="0%" style="stop-color:rgb(23,234,217);stop-opacity: 1"/>
+<stop offset="100%" style="stop-color:rgb(96,120,234);stop-opacity: 1"/>
+</linearGradient>
+<polygon style="stroke: none; stroke-width: 1; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: url(#SVGID_2_131181); fill-rule: nonzero; opacity: 1;"  paint-order="stroke"  points="100,100 0,100 0,95.12 95.12,95.12 95.12,-95.12 -95.12,-95.12 -95.12,0 -100,0 -100,-100 100,-100 100,100 " />
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="matrix(1.9211538461538462 0 0 1.9211538461538462 642.6680024038462 667.1128161574082)" id="text-logo"  >
+<g style=""  paint-order="stroke"   >
+		<g transform="matrix(1 0 0 1 0 0)" id="text-logo-path-0"  >
+<path style="stroke: rgb(255,255,255); stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(49,192,223); fill-rule: nonzero; opacity: 1;"  paint-order="stroke"  transform=" translate(-132.77, 19.25)" d="M 5.5 0 L 9.35 0 L 9.35 -14.3 L 13.2 -14.3 L 20.07 0 L 24.2 0 L 17.16 -14.74 C 20.41 -15.56 22.55 -17.82 22.55 -23.1 L 22.55 -29.7 C 22.55 -37.07 18.43 -38.5 13.2 -38.5 L 5.5 -38.5 Z M 9.35 -17.6 L 9.35 -35.2 L 13.2 -35.2 C 16.55 -35.2 18.7 -34.16 18.7 -29.15 L 18.7 -23.65 C 18.7 -18.64 16.55 -17.6 13.2 -17.6 Z M 51.04 -38.5 L 51.04 0 L 67.54 0 L 67.54 -3.3 L 54.89 -3.3 L 54.89 -17.6 L 64.24 -17.6 L 64.24 -20.9 L 54.89 -20.9 L 54.89 -35.2 L 66.99 -35.2 L 66.99 -38.5 Z M 103.18 0.55 C 108.35 0.55 112.53 -0.88 112.53 -8.25 L 112.53 -9.35 C 112.53 -18.21 97.68 -23.87 97.68 -29.15 C 97.68 -34.16 99.82 -35.2 103.18 -35.2 C 106.53 -35.2 108.68 -34.16 108.68 -29.15 L 108.68 -26.95 L 112.53 -26.95 L 112.53 -30.25 C 112.53 -37.62 108.41 -39.05 103.18 -39.05 C 98.01 -39.05 93.83 -37.62 93.83 -30.25 L 93.83 -29.15 C 93.83 -21.23 108.68 -15.56 108.68 -9.35 C 108.68 -4.34 106.53 -3.3 103.18 -3.3 C 99.82 -3.3 97.68 -4.34 97.68 -9.35 L 97.68 -12.21 L 93.83 -12.21 L 93.83 -8.25 C 93.83 -0.99 97.95 0.55 103.18 0.55 Z M 144.87 -9.35 L 144.87 -38.5 L 141.02 -38.5 L 141.02 -8.25 C 141.02 -0.88 145.2 0.55 150.37 0.55 C 155.59 0.55 159.72 -0.88 159.72 -8.25 L 159.72 -38.5 L 155.87 -38.5 L 155.87 -9.35 C 155.87 -4.34 153.72 -3.3 150.37 -3.3 C 147.01 -3.3 144.87 -4.34 144.87 -9.35 Z M 213.4 -38.5 L 207.9 -38.5 L 201.36 -14.96 L 194.81 -38.5 L 189.31 -38.5 L 189.31 0 L 193.16 0 L 193.16 -30.58 L 199.38 -8.25 L 203.34 -8.25 L 209.55 -30.58 L 209.55 0 L 213.4 0 Z M 243.54 -38.5 L 243.54 0 L 260.04 0 L 260.04 -3.3 L 247.39 -3.3 L 247.39 -17.6 L 256.74 -17.6 L 256.74 -20.9 L 247.39 -20.9 L 247.39 -35.2 L 259.49 -35.2 L 259.49 -38.5 Z" stroke-linecap="round" />
+</g>
+</g>
+</g>
+<g transform="matrix(1.9211538461538462 0 0 1.9211538461538462 639.9941992302308 400.83778081175655)" id="tagline-3a78d944-c0db-44d4-8ad5-60158c925687-logo"  >
+<g style=""  paint-order="stroke"   >
+		<g transform="matrix(1 0 0 1 0 0)" id="tagline-3a78d944-c0db-44d4-8ad5-60158c925687-logo-path-0"  >
+<linearGradient id="SVGID_131182" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1 0 0 1 1.259999999999998 -44.1)"  x1="-1.259999999999991" y1="-11.285819999999973" x2="-1.259999999999991" y2="66.71418000000003">
+<stop offset="0%" style="stop-color:rgb(23,234,217);stop-opacity: 1"/>
+<stop offset="100%" style="stop-color:rgb(96,120,234);stop-opacity: 1"/>
+</linearGradient>
+<filter id="SVGID_131179" y="-20%" height="140%" x="-24.389632107023413%" width="148.77926421404683%" >
+	<feGaussianBlur in="SourceAlpha" stdDeviation="0"></feGaussianBlur>
+	<feOffset dx="3.15" dy="0" result="oBlur" ></feOffset>
+	<feFlood flood-color="rgb(24,232,217)" flood-opacity="1"/>
+	<feComposite in2="oBlur" operator="in" />
+	<feMerge>
+		<feMergeNode></feMergeNode>
+		<feMergeNode in="SourceGraphic"></feMergeNode>
+	</feMerge>
+</filter>
+<path style="stroke: rgb(255,255,255); stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: url(#SVGID_131182); fill-rule: nonzero; opacity: 1;filter: url(#SVGID_131179);"  paint-order="stroke"  transform=" translate(-37.13999999999999, 22.05)" d="M 5.73 -39.25 L 5.73 -4.85 C 5.73 -2.77 3.91 -0.63 1.26 0 L 13.99 0 C 11.34 -0.63 9.51 -2.77 9.51 -4.85 L 9.51 -19.53 L 17.14 -19.53 L 17.39 -19.53 L 27.09 -4.09 C 28.22 -2.33 27.85 -0.63 25.2 0 L 38.56 0 C 35.91 -0.63 32.63 -2.33 31.5 -4.09 L 21.55 -19.97 C 27.97 -21.29 31.94 -25.7 31.94 -31.82 C 31.94 -38.93 26.46 -44.1 17.14 -44.1 L 1.26 -44.1 C 3.91 -43.47 5.73 -41.33 5.73 -39.25 Z M 17.77 -42.84 C 23.94 -42.84 27.85 -38.18 27.85 -31.82 C 27.85 -25.2 23.75 -20.79 17.77 -20.79 L 9.51 -20.79 L 9.51 -39.25 C 9.51 -41.33 11.34 -42.84 13.99 -42.84 Z M 39.82 0 L 58.84 0 C 67.47 0 73.02 -5.1 73.02 -12.29 C 73.02 -18.52 67.98 -23.5 61.05 -24.44 C 65.02 -26.08 67.35 -29.48 67.35 -33.77 C 67.35 -39.56 61.99 -44.1 55.13 -44.1 L 39.82 -44.1 C 42.46 -43.47 44.29 -41.33 44.29 -39.25 L 44.29 -4.85 C 44.29 -2.77 42.46 -0.63 39.82 0 Z M 59.47 -23.31 C 65.33 -23.31 68.92 -18.84 68.92 -12.29 C 68.92 -5.92 64.76 -1.26 59.47 -1.26 L 52.54 -1.26 C 49.9 -1.26 48.07 -2.77 48.07 -4.85 L 48.07 -23.31 Z M 48.07 -24.57 L 48.07 -39.25 C 48.07 -41.33 49.9 -42.84 52.54 -42.84 L 55.76 -42.84 C 60.54 -42.84 63.25 -39.38 63.25 -33.77 C 63.25 -28.54 59.98 -24.57 55.76 -24.57 Z" stroke-linecap="round" />
+</g>
+</g>
+</g>
+<g transform="matrix(1 0 0 1 325 399.63516022566887)" id="tagline-ee21041c-fd7a-4646-a088-df0a2334375e-logo"  >
+<g style=""  paint-order="stroke"   >
+		<g transform="matrix(1 0 0 1 0 0)" id="tagline-ee21041c-fd7a-4646-a088-df0a2334375e-logo-path-0"  >
+<path style="stroke: none; stroke-width: 0; stroke-dasharray: none; stroke-linecap: butt; stroke-dashoffset: 0; stroke-linejoin: miter; stroke-miterlimit: 4; fill: rgb(63,171,226); fill-rule: nonzero; opacity: 1;"  paint-order="stroke"  transform=" translate(0, 0)" d="" stroke-linecap="round" />
+</g>
+</g>
+</g>
+</svg>
